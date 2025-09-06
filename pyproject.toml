@@ -1,0 +1,31 @@
+[tool.poetry]
+name = "\"vacancy-manager\""
+version = "0.1.0"
+description = "\"Менеджер вакансий с hh.ru\""
+authors = ["VoloshchenkoDmitry <eldorado181118@gmail.com>"]
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = "^3.12"
+
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
+
+[project.scripts]
+vacancy-manager = "main:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-dir]
+vacancy_manager = "src"
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0.0",
+    "pytest-cov>=4.0.0",
+    "black>=23.0.0",
+    "flake8>=6.0.0"
+]
